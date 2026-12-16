@@ -3,7 +3,7 @@
 ## Opis projektu
 Interaktywny dashboard **People Analytics** w **Power BI**, analizujący wynagrodzenia, koncentrację wakatów oraz dynamikę ruchu kadr w polskiej ochronie zdrowia i pomocy społecznej (sekcja PKD Q) w latach **2018-2024**. Projekt opiera się na oczyszczeniu i transformacji publicznych danych statystycznych w **Power Query** oraz modelowaniu w schemacie gwiazdy w **Power BI**, wspierając dyrektorów placówek medycznych i zespoły HR w planowaniu budżetów płacowych oraz rekrutacji.
 
-**Pytanie biznesowe:** Jak kształtują się wynagrodzenia, koncentracja wakatów oraz bilans tworzenia i likwidacji miejsc pracy w polskiej ochronie zdrowia w latach 2018–2024 w podziale na województwa — i jak rynkowe wskaźniki przekładają się na skalę pojedynczej placówki?
+**Pytanie biznesowe:** Jak kształtują się wynagrodzenia, koncentracja wakatów oraz bilans tworzenia i likwidacji miejsc pracy w polskiej ochronie zdrowia w latach 2018-2024 w podziale na województwa, jak i rynkowe wskaźniki przekładają się na skalę pojedynczej placówki?
 
 **Główny wynik (2024):** Średnie wynagrodzenie w sektorze osiągnęło **8,63 tys. zł (+14,5% r/r)** przy dodatnim bilansie miejsc pracy (**+206,4**; wskaźnik tworzenia **1,8**), jednak **48,8%** wszystkich wakatów skupiło się w zaledwie **3 województwach** (z liderem wakatów Mazowieckim: **28,4**).
 
