@@ -35,5 +35,5 @@ Dashboard składa się z trzech głównych widoków analitycznych:
 * **`Ochrona_zdrowia_GUS.pbix`:** Plik źródłowy dashboardu Power BI
 ## Źródło danych i przepływ (Schemat)
 
-* **Źródło:** Główny Urząd Statystyczny (GUS) — publiczne zestawy danych dla sekcji *Opieka zdrowotna i pomoc społeczna* (PKD Q) za lata **2018-2024**, obejmujące poziom i dynamikę wynagrodzeń (w sektorze oraz w gospodarce ogółem), wielkość zatrudnienia, wolne miejsca pracy oraz nowe i zlikwidowane miejsca pracy w podziale na 16 województw.
-* **Przepływ danych:** Dane źródłowe GUS → czyszczenie i standaryzacja w **Power Query** → model gwiazdy w **Power BI** (`dim_wojewodztwa`, `dim_lata`, `fact_ruch_zatrudnionych`) → dynamiczne miary **DAX** i symulator What-If zasilające 3 widoki raportu.
+* **Źródło:** Główny Urząd Statystyczny (GUS) - publiczne zestawy danych dla sekcji *Opieka zdrowotna i pomoc społeczna* (PKD Q) za lata **2018-2024**, obejmujące poziom i dynamikę wynagrodzeń (w sektorze oraz w gospodarce ogółem), wielkość zatrudnienia, wolne miejsca pracy oraz nowe i zlikwidowane miejsca pracy w podziale na 16 województw.
+* **Przepływ danych:** Dane źródłowe GUS → czyszczenie i standaryzacja w **Power Query** → model gwiazdy w **Power BI** → dynamiczne miary **DAX** i symulator What-If zasilające 3 widoki raportu.
